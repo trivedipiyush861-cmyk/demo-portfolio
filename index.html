@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Senior Software Engineer (Backend / Distributed Systems)</title>
+  <meta name="description" content="Senior Software Engineer (Backend / Distributed Systems) with 7 years building backend services and data pipelines in Python and Go, focused on high-throughput order and ingestion workflows.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">Backend Engineer</a>
+      <div class="nav-scroll">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#case-study">Case Study</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="button button-outline nav-resume" href="resume.pdf">Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <p class="eyebrow">Senior Software Engineer — Backend / Distributed Systems</p>
+      <h1>Rohan Roy</h1>
+      <p class="lede">
+        Senior Software Engineer (Backend / Distributed Systems) with 7 years
+        building backend services and data pipelines in Python and Go, focused on
+        high-throughput order and ingestion workflows.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#case-study">View Case Study</a>
+        <a class="button button-outline" href="resume.pdf">Download Resume</a>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <h2>About</h2>
+      <div class="prose">
+        <p>
+          Senior Software Engineer (Backend / Distributed Systems) with 7 years
+          building backend services and data pipelines in Python and Go, focused on
+          high-throughput order and ingestion workflows.
+        </p>
+      </div>
+
+      <dl class="fact-strip" aria-label="At a glance">
+        <div class="fact">
+          <dt>Experience</dt>
+          <dd>7 years</dd>
+        </div>
+        <div class="fact">
+          <dt>Languages</dt>
+          <dd>Python · Go</dd>
+        </div>
+        <div class="fact">
+          <dt>Certification</dt>
+          <dd>AWS Certified Solutions Architect – Associate</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section container" id="skills">
+      <h2>Skills, Certifications &amp; Achievements</h2>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Skills</h3>
+          <ul class="tags" aria-label="Skills">
+            <li>Python</li>
+            <li>Go</li>
+            <li>PostgreSQL</li>
+            <li>Redis</li>
+            <li>Kafka</li>
+            <li>Docker</li>
+            <li>Linux</li>
+            <li>REST/gRPC APIs</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Certifications</h3>
+          <ul class="plain-list">
+            <li>AWS Certified Solutions Architect – Associate</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Achievements</h3>
+          <ul class="plain-list">
+            <li>Mentored 3 junior engineers on code reviews and incident debugging</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="case-study">
+      <h2>Featured Case Study</h2>
+
+      <article class="case-study">
+        <header class="case-header">
+          <h3>Order Status Ingestion Pipeline</h3>
+          <ul class="tags" aria-label="Tools">
+            <li>Go</li>
+            <li>Kafka</li>
+          </ul>
+        </header>
+
+        <figure class="case-figure" id="case-architecture">
+          <img
+            src="assets/ingestion-architecture.svg"
+            width="720"
+            height="760"
+            alt="Sanitized architecture diagram: order status events flow into Kafka, then into a Go ingestion service that performs a deduplication lookup against a Redis in-memory cache; duplicate events are dropped and unique events continue to a downstream store."
+          >
+          <figcaption>
+            Sanitized, simplified architecture. Rebuilt in Go and Kafka; Redis
+            handles deduplication. Error rate reduced from
+            <strong class="metric">7%</strong> to
+            <strong class="metric">1%</strong>; p99 latency reduced from
+            <strong class="metric">300 ms</strong> to
+            <strong class="metric">130 ms</strong>.
+            <a class="figure-link" href="assets/ingestion-architecture.svg" target="_blank" rel="noopener">View full-size diagram</a>
+          </figcaption>
+        </figure>
+
+        <div class="case-grid">
+          <section class="case-block">
+            <h4>Problem</h4>
+            <p>
+              The order status ingestion pipeline had duplicate event bugs, elevated
+              p99 latency, and reliability issues. This resulted in reducing the error
+              rate from <strong class="metric">7%</strong> to
+              <strong class="metric">1%</strong>.
+            </p>
+          </section>
+
+          <section class="case-block">
+            <h4>Role</h4>
+            <p>
+              Sole software engineer in the team rebuilding the pipeline.
+            </p>
+          </section>
+
+          <section class="case-block">
+            <h4>Approach</h4>
+            <p>
+              Rebuilt the order status ingestion pipeline in Go and Kafka and fixed
+              duplicate event bugs by using a highly available KV cache (in-memory).
+            </p>
+          </section>
+
+          <section class="case-block">
+            <h4>Tools</h4>
+            <ul class="tags" aria-label="Tools used">
+              <li>Go</li>
+              <li>Kafka</li>
+              <li>Redis</li>
+            </ul>
+          </section>
+
+          <section class="case-block case-block--result">
+            <h4>Result</h4>
+            <p>
+              Cut p99 latency and improved reliability.
+              The p99 latency came down from
+              <strong class="metric">300 ms</strong> to
+              <strong class="metric">130 ms</strong>.
+            </p>
+          </section>
+
+          <section class="case-block">
+            <h4>Learning</h4>
+            <p>
+              It's very important to observe the time and memory leaks before jumping
+              into the refactoring activity of a pipeline logic.
+            </p>
+          </section>
+        </div>
+      </article>
+
+      <section class="case-evidence" id="evidence" aria-labelledby="evidence-heading">
+        <h3 id="evidence-heading">Evidence &amp; Links</h3>
+        <ul class="evidence-links">
+          <li><a href="#case-architecture">Architecture diagram</a></li>
+          <li><a href="assets/ingestion-architecture.svg" target="_blank" rel="noopener">View full-size SVG</a></li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="section container" id="contact">
+      <h2>Contact</h2>
+      <p class="lede">Get in touch.</p>
+      <ul class="contact-links">
+        <li><a href="mailto:rohan.roy@example.com">rohan.roy@example.com</a></li>
+        <li><a href="resume.pdf">Download Resume (resume.pdf)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Portfolio — Senior Software Engineer (Backend / Distributed Systems)</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#case-study">Case Study</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/df746b41-2444-4f7e-8f19-0cdf0f551d56/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "df746b41-2444-4f7e-8f19-0cdf0f551d56" })
+    )
+</script>
+</body>
+</html>
